@@ -23,7 +23,7 @@ repository               : "mbeeman4/mbeeman4.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "nheri_portrait_cropped.jpg" #"fig3_v3.png" # 
+  avatar           : "nheri_2.jpg" #"fig3_v3.png" # 
   name             : "Max Beeman"
   pronouns         : # example: "she/her"  
   bio              : "Short biography for the left-hand sidebar"
